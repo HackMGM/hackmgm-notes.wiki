@@ -12,5 +12,6 @@
 For next meeting:
 * Decide on process for choosing new brigade projects.
 * Closure on whether we will be part of CFA.
+   * Determine whether we want our next project to be our own website
 * https://docs.google.com/document/d/19bN5RWK5nQTpz0mHUViHrzHiommBUAMSztwNRzUcxYo/edit#
 * https://docs.google.com/document/d/1SAGXWKPqDXwHHSVxXv_rzJRCjLTSqgjyWN6vcGOvLcY/edit
