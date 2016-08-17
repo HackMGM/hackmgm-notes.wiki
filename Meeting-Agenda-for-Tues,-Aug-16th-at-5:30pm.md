@@ -10,6 +10,7 @@
 
 
 For next meeting:
+* Meeting 4:30pm-5:45pm on 24th. Elijah will send invite.
 * Decide on process for choosing new brigade projects.
 * Closure on whether we will be part of CFA.
    * Determine whether we want our next project to be our own website
