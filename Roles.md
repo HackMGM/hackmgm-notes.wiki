@@ -3,3 +3,4 @@ Welcome to the hackmgm-notes wiki!
 * Jacqueline: Delivery Lead
 * Elijah:  Community Organizer
 * Lex: Storyteller (Boyd covers press part)
+* Jason: Developer
